@@ -1,1 +1,6 @@
-Welcome to the Sample-repository01 wiki!
+# Project Wiki
+
+- [Getting Started](Getting-Started)
+- [Architecture](Architecture)
+- [Workflows](Workflows)
+- [Troubleshooting](Troubleshooting)
